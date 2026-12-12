@@ -1,0 +1,12 @@
+{
+ "titulo": "Alejandro Magno en Gaugamela",
+ "fuentes": [
+  "Arriano, Anábasis de Alejandro, libro III",
+  "World History Encyclopedia · TheCollector · HistoryNet (Military History)"
+ ],
+ "tope_caracteres": 350,
+ "lineas": [
+  { "texto": "Alejandro Magno llegó con 47,000 hombres.", "tts": "[firm] Alejandro Magno llegó con cuarenta y siete mil hombres." },
+  { "texto": "Enfrente lo esperaban 100,000 persas, con elefantes, carros de guerra y caballería.", "tts": "Enfrente lo esperaban cien mil persas... con elefantes, carros de guerra y caballería." }
+ ]
+}

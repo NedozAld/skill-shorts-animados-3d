@@ -1,0 +1,12 @@
+{
+ "slug": "shorts-animados-3d",
+ "nombre": "Shorts animados 3D (caricatura)",
+ "version": "2026-12-12a",
+ "python": "3.12",
+ "blender": false,
+ "playwright": false,
+ "remotion": true,
+ "voz": "eleven",
+ "voces": 1,
+ "whisper": true
+}

@@ -1,0 +1,28 @@
+# Secretos y perfil local
+.env
+perfil.json
+instalado.json
+
+# Python
+__pycache__/
+*.pyc
+
+# Node / Remotion
+motor/remotion/node_modules/
+motor/remotion/out/
+
+# Voz copiada al motor y salidas de render
+motor/remotion/public/voz/*.wav
+
+# Salidas de proyectos de video (si alguien los guarda dentro del repo)
+**/.render/
+**/final/
+**/revision/
+**/qa/
+**/voz.wav
+**/palabras.json
+**/audio/
+
+# Sistema
+.DS_Store
+Thumbs.db
